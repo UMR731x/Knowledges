@@ -1,0 +1,6 @@
+linux-core/labs/bin/
+*.o
+*.out
+.DS_Store
+__pycache__/
+*.pyc
